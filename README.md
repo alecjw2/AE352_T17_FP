@@ -8,6 +8,8 @@
 
 ## 📁 Project Structure
 
+All code to achive the performance goals can be found in the Final_Project .ipynb file
+
 - **Performance_Goal_1**
     - Performance goal 1 states that the drone must be able to hover at an altitude of $1\,\text{m}$ above the ground for a duration of 2 minutes.
 - **Performance_Goal_2**
