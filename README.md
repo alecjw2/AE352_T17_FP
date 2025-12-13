@@ -8,3 +8,9 @@
 
 ## 📁 Project Structure
 
+- **Performance_Goal_1**
+    - Performance goal 1 states that the drone must be able to hover at an altitude of $1\,\text{m}$ above the ground for a duration of 2 minutes.
+- **Performance_Goal_2**
+    - Performance goal 2 states that the drone must demonstrate stability in dynamic flight by flying in a circle with a radius of $2\,\text{m}$ at an altitude of $1\,\text{m}$, maintaining a speed of $0.5\,\text{m/s}$ for at least 1 minute.
+- **Performance_Goal_2**
+    - 
